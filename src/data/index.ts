@@ -1,0 +1,5 @@
+export * from './pokemon'
+export * from './moves'
+export * from './items'
+export { townMap } from './maps/town'
+export { route1Map, ROUTE1_ENCOUNTERS } from './maps/route1'
